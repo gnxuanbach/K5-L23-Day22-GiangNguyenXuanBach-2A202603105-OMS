@@ -13,7 +13,7 @@
 |---:|---|---|---|
 | 1 | Giang Nguyễn Xuân Bách | 2A202603105 | Người A: cài gói class-a, gán OMS Job 1 (d22_wa01-d22_wa05) và Pose Job 1 (d22_wa01, wa03, wa04, wa05) |
 | 2 | Hoàng Gia Bảo | 2A202603138 | Người B: gán OMS Job 2 (d22_wa06-d22_wa10) và Pose Job 2 (d22_wa08, wa09, wa13, wa20) |
-| 3 | Đặng Hoàng Gia | | Người C: sửa prelabel work_noisy.xml cho OMS Job 3 & 4 (d22_wa11-d22_wa20) |
+| 3 | Đặng Hoàng Gia | 2A202603065 | Người C: sửa prelabel work_noisy.xml cho OMS Job 3 & 4 (d22_wa11-d22_wa20) |
 | 4 | Nguyễn Mạnh Đức | 2A202603153 | Người D: gán độc lập lần 2 OMS (wa08, wa11, wa13, wa15, wa17) và Pose (wa08, wa13, wa20) |
 | 5 | Ngọ Đức Trinh | | Người E (Reviewer): đối chiếu bản 1 & 2, chốt exports/after, QC 4, review log, báo cáo nhóm và nộp bài |
 
