@@ -1,0 +1,8 @@
+image,issue,status,reason,reviewer
+d22_wa08.jpg,Pose S3 (trẻ): Bảo vs Đức lệch 5 điểm - tai trái ID5 outside vs occluded; hông ID12-13 visible vs occluded; cổ chân ID16-17 lệch 21-25px,open,"Đối chiếu ảnh: tai bị đầu che vẫn ước lượng được -> occluded; tay đặt trên đùi che hông -> occluded; cổ chân đặt tại khớp, không trên giày",Trinh
+d22_wa08.jpg,Pose S5: tai phải ID4 outside vs occluded; cổ tay ID10-11 lệch 26-41px; vai trái ID7 lệch 23px; hông trái ID13 lệch 22px,open,"Cổ tay đặt tại chỗ cẳng tay nối bàn tay (mép tay áo), không trên mu bàn tay; tai bị đầu che -> occluded",Trinh
+d22_wa13.jpg,Pose S3 (trẻ): tai trái ID5 outside vs occluded; hông phải ID12 visible vs occluded (lệch 21px); cổ chân ID16 lệch 24px,open,"Ảnh tối, tay che hông -> occluded; cổ chân tại khớp",Trinh
+d22_wa20.jpg,Pose S5 (trẻ): tai phải ID4 outside vs occluded; khuỷu phải ID8 occluded vs visible; hông ID12-13 visible vs occluded (lệch tới 31px); cổ tay ID10 và cổ chân ID16-17 lệch 20-24px,open,Khuỷu nhìn rõ trên tay áo -> visible; tay che hông -> occluded; cổ tay/cổ chân tại khớp,Trinh
+d22_wa08.jpg,"OMS: so 2 lượt gán độc lập (Bảo vs Đức) - 3 box ghép IoU 0.85-0.97, seat/age/belt/can_review trùng",ignored,"Hai bản khớp, không cần sửa",Trinh
+d22_wa13.jpg,"OMS: belt trẻ S3 Gia unknown, Đức not_fastened; cờ occluded Gia=1 Đức=0",fixed,"Dây xe treo thả bên ghế trẻ, không có dây chéo vai-hông nên not_fastened; trẻ và ghế không bị vật che nên occluded=0",Trinh
+d22_wa11.jpg,"OMS: cờ occluded Gia=1, Đức=0 cho hai người lớn",fixed,"Người S5 bị cắt đầu ở mép ảnh, không bị vật che nên occluded=0. Áp cùng quy ước cho wa12 wa14 wa15 wa17 wa18 wa19 wa20",Trinh

@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,no,"Hai lượt gán độc lập (Bảo-Đức wa08 và Gia-Đức wa11 wa13 wa15 wa17) khớp IoU 0.85-0.99 và đủ person. Riêng d22_wa05 rất tối: chỉ có 1 item ở S3, chưa xác nhận được có người hay trẻ trong ghế nên chưa trả lời yes (review_log: wa05 open)",Trinh
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"Ghế trẻ đã gán ở wa04 wa06 wa07 wa08 wa13 wa15 wa16 wa17 wa18 wa20; ghế trống có box: wa06 wa07 S3, wa16 wa17 wa18 S5, wa20 S3. d22_wa03 trẻ S5 ngồi thẳng trên ghế sau nên không có child_seat",Trinh
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"Chỉ dùng S3 và S5 (zoe_rear). Cặp person và child_seat cùng ghế là hợp lệ. check after: 0 ERROR, không có R_DUP_SEAT. Skeleton wa08 wa20 đã đúng ghế",Trinh
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,"8 box trẻ (wa03 S5 wa04 wa08 S3 wa13 wa15 S5 wa17 wa18 wa20 S5) đều age=child và can_review=true. check after: 8 R_PENDING chờ duyệt, 0 R_CHILD_REVIEW_FLAG",Trinh
+5,Belt khớp bằng chứng nhìn thấy?,yes,"Dây xe treo thả ở wa08 wa13 wa15 wa17 wa20 nên not_fastened; wa03 người lớn S3 thấy dây chéo vai-hông nên fastened. wa13 đổi unknown thành not_fastened sau khi mở ảnh. Gold chưa có nhãn belt nên cần Coach duyệt",Trinh
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"Item là túi và vật rời: wa13 S5 túi xách 244x212 px, wa10 wa12 wa16 wa19. check after không có R_SMALL_ITEM",Trinh
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"Box ôm phần nhìn thấy; người bị cắt ở mép ảnh (wa11) không tính occluded. Chốt occluded=0 cho wa11 wa12 wa13 wa14 wa15 wa17 wa18 wa19 wa20 vì không có vật che. Chỉ lệch Gia-Đức ở cờ này và belt wa13",Trinh
+8,Đã lưu và export XML đủ thuộc tính?,yes,"exports/after/oms.xml 20 ảnh 39 box, pose.xml 8 ảnh 8 skeleton, CVAT for images 1.1. Đã strip-metadata và verify-submission",Trinh
