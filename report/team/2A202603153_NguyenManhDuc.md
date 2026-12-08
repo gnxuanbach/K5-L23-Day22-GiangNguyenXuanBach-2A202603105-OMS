@@ -51,7 +51,7 @@ Không có người nào thiếu scope trong 3 ảnh pose. Ghế sơ sinh S3 ở
    - `d22_wa20`: em bé ngồi ghế trẻ bên phải ảnh (x ≈ 622–794 px) nhưng để `seat=S3` → sửa thành S5.
 
 **Ca cần reviewer lưu ý:**
-- `d22_wa13`, trẻ S3 trong ghế sơ sinh: ảnh tối, vùng ngực khó nhìn. Đang để `belt=not_fastened`; nếu reviewer thấy không đủ căn cứ thì đổi sang `unknown`. <!-- TODO Đức: chốt lựa chọn cuối -->
+- `d22_wa13`, trẻ S3 trong ghế sơ sinh: ảnh tối, vùng ngực khó nhìn. Chốt `belt=not_fastened`: không thấy dây chéo vai–hông ở vùng quan sát được, và dây an toàn của xe ở cả hai bên treo không dùng. Ghi lại để reviewer đối chiếu vì ảnh thiếu sáng.
 - Bốn mục `R_PENDING` còn lại là do đã bật `can_review` cho trẻ, chờ reviewer xác nhận tuổi.
 
 ## Bằng chứng
